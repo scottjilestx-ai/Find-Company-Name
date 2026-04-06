@@ -1,0 +1,12 @@
+{
+  "name": "domain-finder",
+  "version": "1.0.0",
+  "description": "Find available .com domains by combining two English words — built for AI algo trading company naming",
+  "main": "finder.js",
+  "scripts": {
+    "start": "node finder.js",
+    "find": "node finder.js"
+  },
+  "keywords": ["domain", "finder", "dns", "naming"],
+  "license": "MIT"
+}
